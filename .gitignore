@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Виртуальное окружение проекта
+.venv/
+
+# Данные приложения (локальные)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Модели (крупные GGUF-файлы не хранятся в репозитории)
+models/
+*.gguf
+
+# Настройки пользователя (перезаписываются при работе)
+config.json
+
+.pytest_cache/
+
+# IDE / ОС
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
